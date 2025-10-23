@@ -13,6 +13,17 @@ const translations = {
       "Hammaga salom! Mening ismim Kamoliddin Yursunov, men frontend dasturchiman. Janubiy Koreyadagi Yongin Universitetini tamomlab, veb texnologiyalar va zamonaviy foydalanuvchi interfeysi dizayni bo‘yicha mustahkam bilimga ega bo‘ldim. O‘zbekistonga qaytgach, Najot Ta’limda frontend dasturlashni o‘rganib, ko‘nikmalarimni yanada rivojlantirdim.",
     prect:
       "Men ijodiy g‘oyalarni funksional va chiroyli raqamli tajribalarga aylantirishni yoqtiraman. Diqqatim toza, samarali kod yozish va javob beruvchi, qulay interfeyslar yaratishga qaratilgan. Dasturlashdan tashqari, men doimo yangi vositalar va freymvorklarni o‘rganib, veb-ishlab chiqish dunyosidagi yangiliklardan xabardor bo‘lib turaman. Meni qiziqish, ijodkorlik va haqiqiy natija beradigan mahsulotlar yaratishga bo‘lgan ishtiyoq ilhomlantiradi.",
+
+    myDesc:
+      "Salom! Men Najot talim o'quv markazida 2025-yil 1-yanvardan beri frontend dasturlashni o‘rganib kelmoqdaman. Bu yo‘nalishda hozirga qadar ikki yildan ortiq tajribaga egaman. Frontendga bo‘lgan qiziqishim universitetda o‘qib yurgan paytimda boshlangan — o‘shandan beri kod orqali g‘oyalarni jonlantirish menga katta zavq bag‘ishlaydi. Har kuni yangi texnologiyalarni o‘rganish va loyihalar ustida ishlash menga ilhom beradi.",
+
+    myKor:
+      "Men 2018-yil 1-yanvarda Koreyaga til o‘rganish uchun yo‘l oldim. U yerda bir yil davomida koreys tilini mukammal o‘rganib chiqdim. So‘ngra Yong In universitetida kompyuter injiniringi yo‘nalishida to‘rt yil tahsil oldim. O‘qishni tugatgach, o‘z soham bo‘yicha ish qidirdim va ikki yil davomida tajriba to‘pladim. Biroq, Koreyada IT sohasida raqobat juda kuchli va oyliklar nisbatan past bo‘lgani sababli O‘zbekistonga qaytishga qaror qildim. Endi esa o‘zimning tajribam va bilimlarimni vatandagi loyihalarda qo‘llashni maqsad qilganman.",
+
+    myKol:
+      "Men 2015-yilda O‘zbekiston Transport kollejiга o‘qishga kirganman. U yerda transport va avtomobil texnologiyalari, avtomobil jihozlarini ta’mirlash hamda loyihalash yo‘nalishida tahsil oldim. 2017-yilda kollejni muvaffaqiyatli tamomlab, texnika sohasida zarur bilim va amaliy tajriba orttirdim. Shundan so‘ng, koreys tiliga bo‘lgan qiziqishim ortib, yangi imkoniyatlarni izlab Koreyaga yo‘l oldim. Bu qaror hayotimdagi muhim burilish bo‘ldi — til, madaniyat va texnologiyani birlashtirish imkonini berdi.",
+    myMak:
+      "Men 2005-yilda boshlang‘ich maktabga qadam qo‘yganman. O‘sha davrda har bir yangi dars, har bir yangi kitob men uchun kichik bir sarguzasht edi. 2015-yilda maktabni muvaffaqiyatli tamomladim. Shu yillar davomida nafaqat bilim, balki do‘stlik, sabr va orzular sari intilish nima ekanini o‘rgandim — bu davr mening hayotimdagi eng iliq xotiralardan biridir.",
   },
   ru: {
     home: "Главная",
@@ -26,7 +37,16 @@ const translations = {
     hello:
       "Всем привет! Меня зовут Камолиддин Юрсунов, я увлечённый frontend-разработчик. Я окончил Университет Йонгина в Южной Корее, где получил прочные знания в области веб-технологий и современного дизайна пользовательских интерфейсов. После возвращения в Узбекистан я продолжил развиваться, изучая Frontend-разработку в Najot Ta’lim.",
     prect:
-      "Мне нравится превращать креативные идеи в функциональные и визуально привлекательные цифровые продукты. Мой приоритет — писать чистый, эффективный код и создавать адаптивные, удобные интерфейсы. Помимо программирования, я постоянно изучаю новые инструменты и фреймворки, чтобы быть в курсе последних тенденций веб-разработки. Меня вдохновляют любознательность, творчество и стремление создавать продукты, которые действительно приносят пользу.",
+      "Мне нравится  превращать креативные идеи в функциональные и визуально привлекательные цифровые продукты. Мой приоритет — писать чистый, эффективный код и создавать адаптивные, удобные интерфейсы. Помимо программирования, я постоянно изучаю новые инструменты и фреймворки, чтобы быть в курсе последних тенденций веб-разработки. Меня вдохновляют любознательность, творчество и стремление создавать продукты, которые действительно приносят пользу.",
+
+    myDesc:
+      "Привет! в учебном центре Najot Ta’lim С 1 января 2025 года я изучаю frontend-разработку. За это время я приобрёл более двух лет опыта в этой сфере. Мой интерес к frontend начался ещё во время учёбы в университете — с тех пор создание идей через код приносит мне огромное удовольствие. Каждый день я стараюсь изучать новые технологии и развивать свои проекты, что вдохновляет меня двигаться дальше.",
+    myKor:
+      "1 января 2018 года я уехал в Корею, чтобы изучать корейский язык. В течение года я овладел языком, после чего поступил в университет Yong In на направление «Компьютерная инженерия» и проучился там четыре года. После окончания университета я искал работу по своей специальности и приобрёл двухлетний опыт. Однако из-за высокой конкуренции и относительно низких зарплат в IT-сфере Кореи я решил вернуться в Узбекистан. Сейчас я стремлюсь применять свои знания и опыт в местных проектах и продолжать развиваться как разработчик.",
+    myKol:
+      "В 2015 году я поступил в Транспортный колледж Узбекистана, где изучал транспортные и автомобильные технологии, обслуживание и проектирование автомобилей. В 2017 году я успешно окончил колледж, получив необходимые технические знания и практический опыт. После этого мой интерес к корейскому языку усилился, и я отправился в Корею в поисках новых возможностей. Это решение стало важным поворотным моментом в моей жизни — оно позволило объединить язык, культуру и технологии.",
+    myMak:
+      "В 2005 году я пошёл в начальную школу. В то время каждый новый урок и каждая книга были для меня настоящим приключением. В 2015 году я успешно окончил школу, приобретя не только знания, но и понимание дружбы, терпения и стремления к мечтам. Школьные годы навсегда останутся одними из самых тёплых и запоминающихся моментов в моей жизни.",
   },
   kr: {
     home: "홈",
@@ -41,6 +61,15 @@ const translations = {
       "안녕하세요! 제 이름은 카몰리딘 유르수노브이고, 열정적인 프론트엔드 개발자입니다. 저는 한국 용인대학교를 졸업하여 웹 기술과 현대적인 사용자 인터페이스 디자인에 대한 탄탄한 기초를 다졌습니다. 이후 우즈베키스탄으로 돌아와 Najot Ta’lim에서 프론트엔드 개발을 배우며 제 실력을 더욱 향상시켰습니다.",
     prect:
       "저는 창의적인 아이디어를 기능적이고 시각적으로 매력적인 디지털 경험으로 만드는 것을 즐깁니다. 깨끗하고 효율적인 코드를 작성하고 반응형이며 사용하기 쉬운 인터페이스를 만드는 데 집중하고 있습니다. 코딩 외에도 항상 새로운 도구와 프레임워크를 배우며 빠르게 변화하는 웹 개발 세계에서 앞서 나가기 위해 노력합니다. 호기심, 창의성, 그리고 의미 있는 제품을 만들고자 하는 열정이 저를 움직이게 합니다.",
+
+    myDesc:
+      "안녕하세요! Najot Ta’lim 교육 센터에서 저는 2025년 1월 1일부터 프론트엔드 개발을 배우고 있습니다. 지금까지 이 분야에서 2년 이상의 경험을 쌓았습니다. 프론트엔드에 대한 관심은 대학 시절부터 시작되었으며, 그때부터 코드를 통해 아이디어를 실현하는 것이 큰 즐거움을 주었습니다. 매일 새로운 기술을 배우고 프로젝트를 진행하면서 성장할 수 있는 영감을 얻고 있습니다.",
+    myKor:
+      "저는 2018년 1월 1일에 한국어를 배우기 위해 한국으로 떠났습니다. 1년 동안 한국어를 완벽하게 배우고, 이후 용인대학교 컴퓨터공학과에 입학하여 4년 동안 공부했습니다. 졸업 후 전공 분야에서 일을 찾아 2년간 경험을 쌓았습니다. 하지만 한국의 IT 분야는 경쟁이 치열하고 급여 수준이 낮아, 결국 우즈베키스탄으로 돌아가기로 결정했습니다. 지금은 한국에서 배운 지식과 경험을 바탕으로 고국의 프로젝트에 기여하며 개발자로서 계속 성장하고자 합니다.",
+    myKol:
+      "저는 2015년에 우즈베키스탄 교통대학(Transport College)에 입학하여 자동차 기술, 차량 정비 및 설계 분야를 공부했습니다. 2017년에 성공적으로 졸업하면서 기술적인 지식과 실무 경험을 쌓았습니다. 그 후 한국어에 대한 관심이 커져 새로운 기회를 찾기 위해 한국으로 가기로 결심했습니다. 이 결정은 제 인생의 중요한 전환점이 되었고, 언어와 문화, 기술을 하나로 연결할 수 있는 계기가 되었습니다.",
+    myMak:
+      "저는 2005년에 초등학교에 입학했습니다. 그 당시에는 새로운 수업과 책 한 권 한 권이 저에게 작은 모험처럼 느껴졌습니다. 2015년에 졸업하면서 지식뿐만 아니라 우정, 인내심, 그리고 꿈을 향한 열정을 배웠습니다. 학교 시절은 제 인생에서 가장 따뜻하고 잊을 수 없는 추억으로 남아 있습니다.",
   },
   en: {
     home: "Home",
@@ -56,6 +85,15 @@ const translations = {
 
     prect:
       "I enjoy turning creative ideas into functional and visually appealing digital experiences. My focus is on writing clean, efficient code and crafting responsive, user-friendly interfaces.Beyond coding, I’m constantly learning and exploring new tools and frameworks to stay ahead in the ever-evolving world of web development.I’m driven by curiosity, creativity, and the desire to grow as a developer — building products that make a real impact.",
+
+    myDesc:
+      "Hello! at Najot Ta’lim learning center I've been learning frontend development since January 1, 2025. Over this time, I’ve gained more than two years of experience in this field. My passion for frontend began back in university — ever since then, bringing ideas to life through code has been something I truly enjoy. Learning new technologies and working on projects every day keeps me inspired and motivated to grow.",
+    myKor:
+      "I left for Korea on January 1, 2018, to study the Korean language. I spent one year mastering the language and later entered Yong In University, where I studied Computer Engineering for four years. After graduation, I searched for a job in my field and gained two years of experience. However, due to the high competition and relatively low salaries in Korea’s IT industry, I decided to return to Uzbekistan. Now, I aim to apply my knowledge and experience to local projects and continue growing as a developer.",
+    myKol:
+      "In 2015, I entered the Uzbekistan Transport College, where I studied transport and automotive technologies, vehicle maintenance, and design. I successfully graduated in 2017, gaining valuable technical knowledge and practical experience. After that, my interest in the Korean language grew, and I decided to go to Korea in search of new opportunities. This decision became a turning point in my life — it allowed me to connect language, culture, and technology in a meaningful way.",
+    myMak:
+      "I started elementary school in 2005. At that time, every new lesson and every book felt like a small adventure to me. I graduated in 2015, having not only gained knowledge but also learned the true value of friendship, patience, and chasing dreams. Those school years remain some of the warmest and most unforgettable memories of my life.",
   },
 };
 

@@ -35,7 +35,7 @@ export default function KYLogo8({ width = 100, height = 5, className = "" }) {
         fontFamily="Inter, Poppins, sans-serif"
         fontSize="122"
         fontWeight="800"
-        fill="#071021"
+        fill="white"
       >
         KY
         <tspan fill="#00ff9d">.dew</tspan>

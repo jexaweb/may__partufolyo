@@ -6,12 +6,16 @@ const images = [
     src: "../flags/img1.png",
     name: "EXTREME PILOT",
     des: "Experience the thrill of extreme aviation and push the boundaries of flight",
+    w: 600,
+    h: 400,
   },
   {
     id: 2,
     src: "../flags/img2.png",
     name: "MOUNTAIN CLIMBER",
     des: "Conquer the highest peaks and challenge yourself in nature",
+    w: 600,
+    h: 400,
   },
   {
     id: 3,
@@ -90,7 +94,7 @@ export default function Slider() {
 
   return (
     <div
-      className="relative w-full min-h-220 flex items-center justify-center overflow-hidden bg-black"
+      className="relative w-full min-h-220 flex items-center justify-center overflow-hidden bg-black "
       style={{ backgroundImage: `url(${bgImage})` }}
     >
       <div
@@ -128,7 +132,11 @@ export default function Slider() {
                 ? "left-[calc(50%+370px)] sm:left-[calc(50%+540px)] md:left-[calc(50%+680px)] top-1/2 -translate-y-1/2 w-[80px] sm:w-[120px] md:w-[150px] h-[140px] sm:h-[200px] md:h-[250px] z-[2] opacity-40 lg:left-150"
                 : "left-[calc(50%+480px)] sm:left-[calc(50%+720px)] md:left-[calc(50%+880px)] top-1/2 -translate-y-1/2 w-[60px] sm:w-[100px] md:w-[120px] h-[120px] sm:h-[160px] md:h-[220px] z-[1] opacity-0 lg:left-160"
             }`}
-            style={{ backgroundImage: `url(${img.src})` }}
+            style={{
+              backgroundImage: `url(${img.src})`,
+              width: `${img.w}px`,
+              height: `${img.h}px`,
+            }}
           ></div>
         ))}
       </div>
