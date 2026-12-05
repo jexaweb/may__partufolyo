@@ -1,42 +1,24 @@
-import { useEffect } from "react";
-import { useLanguage } from "./LanguageContext";
+import { LANGUAGES, useLanguage } from "./LanguageContext";
 
 export default function MobilLanguageDropdown() {
   const { language, setLanguage } = useLanguage();
 
-  const langs = [
-    { code: "uz", label: "Uz", flag: "/flags/uzb.png" },
-    { code: "ru", label: "Ru", flag: "/flags/rus.png" },
-    { code: "kr", label: "Kr", flag: "/flags/korea.png" },
-    { code: "en", label: "En", flag: "/flags/english.png" },
-  ];
-
-  useEffect(() => {
-    const savedLang = localStorage.getItem("language");
-    if (savedLang) {
-      setLanguage(savedLang);
-    }
-  }, [setLanguage]);
-
-  const handleSelect = (code) => {
-    setLanguage(code);
-    localStorage.setItem("language", code);
-  };
-
   return (
-    <div className="flex items-center gap-3">
-      {langs.map((lang) => (
+    <div className="grid grid-cols-4 gap-2">
+      {LANGUAGES.map((lang) => (
         <button
           key={lang.code}
-          onClick={() => handleSelect(lang.code)}
-          className={`flex items-center gap-2 px-2 py-1 rounded-md transition-all duration-200 ${
+          type="button"
+          onClick={() => setLanguage(lang.code)}
+          aria-pressed={lang.code === language}
+          className={`flex items-center justify-center gap-2 py-2 rounded-xl text-sm font-semibold transition-colors ${
             lang.code === language
-              ? "bg-cyan-600 text-white"
-              : "bg-gray-800 text-gray-300 hover:bg-gray-700"
+              ? "bg-brand text-black"
+              : "bg-base-200 hover:bg-base-300"
           }`}
         >
-          <img src={lang.flag} alt={lang.label} className="w-5 h-5" />
-          {lang.label}
+          <img src={lang.flag} alt="" className="w-5 h-5 rounded-full object-cover" />
+          {lang.short}
         </button>
       ))}
     </div>

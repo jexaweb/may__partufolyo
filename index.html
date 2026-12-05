@@ -1,15 +1,47 @@
 <!DOCTYPE html>
-<html lang="en " Theme="light">
+<html lang="uz" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./src/index.css" />
-    <title>ABOUT ME</title>
+    <title>Kamoliddin Yursunov — Front-End Developer</title>
+    <meta
+      name="description"
+      content="Kamoliddin Yursunov — React, Tailwind CSS va zamonaviy veb texnologiyalar bilan ishlovchi Front-End dasturchi portfoliosi."
+    />
+    <meta name="theme-color" content="#020617" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kamoliddin Yursunov — Front-End Developer" />
+    <meta
+      property="og:description"
+      content="Zamonaviy, tezkor va moslashuvchan veb-saytlar yarataman."
+    />
+    <meta property="og:image" content="/mi.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&family=Space+Grotesk:wght@500..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="/mi.png" fetchpriority="high" />
+
+    <!-- Mavzuni sahifa chizilishidan oldin o'rnatamiz (oq "miltillash" bo'lmasligi uchun) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var theme =
+            saved ||
+            (window.matchMedia("(prefers-color-scheme: light)").matches
+              ? "light"
+              : "dark");
+          document.documentElement.setAttribute("data-theme", theme);
+          var lang = localStorage.getItem("language");
+          if (lang) document.documentElement.lang = lang === "kr" ? "ko" : lang;
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

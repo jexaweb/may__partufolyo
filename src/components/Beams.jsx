@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unknown-property */
 import {
   forwardRef,
   useImperativeHandle,
@@ -307,7 +306,7 @@ const MergedPlanes = forwardRef(({ material, width, count, height }, ref) => {
   });
   return <mesh ref={mesh} geometry={geometry} material={material} />;
 });
-MergedPlanes.displayName = "MergedPlanes";
+MergedPlanes.displayName = "MergedPlanes ";
 
 const PlaneNoise = forwardRef((props, ref) => (
   <MergedPlanes

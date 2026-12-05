@@ -1,67 +1,73 @@
-import React from "react";
-import { NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
+import { Github, Linkedin, Send, Mail } from "lucide-react";
 import { useLanguage } from "./LanguageContext";
-import translations from "../hooks/translations";
-import { Github, Linkedin, Twitter } from "lucide-react";
+import KYLogo8 from "./Logo";
+import { site } from "../data/site";
+
+const navItems = [
+  { id: "home", to: "/" },
+  { id: "about", to: "/about" },
+  { id: "portfolio", to: "/portfolio" },
+  { id: "contact", to: "/contact" },
+];
+
+const socials = [
+  { href: site.socials.github, icon: Github, label: "GitHub" },
+  { href: site.socials.linkedin, icon: Linkedin, label: "LinkedIn" },
+  { href: site.socials.telegram, icon: Send, label: "Telegram" },
+  { href: `mailto:${site.email}`, icon: Mail, label: "Email" },
+];
 
 export default function Footer() {
-  const { language } = useLanguage();
-  const t = translations[language];
-
-  const navItems = [
-    { id: "home", to: "/" },
-    { id: "about", to: "/about" },
-    { id: "portfolio", to: "/portfolio" },
-    { id: "contact", to: "/contact" },
-  ];
+  const { t } = useLanguage();
 
   return (
-    <footer className="bg-slate-900/90 backdrop-blur-md text-gray-300 py-8  border-t border-slate-700/50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-6">
-        {/* 🔹 Navigation Links */}
-        <nav className="flex flex-wrap justify-center gap-6">
+    <footer className="relative border-t border-base-content/10 bg-base-200/40">
+      <div className="my-container py-12 grid gap-10 md:grid-cols-3 items-center">
+        <div className="text-center md:text-left">
+          <Link to="/" viewTransition className="inline-block" aria-label="KY.dev">
+            <KYLogo8 className="h-8 w-auto" />
+          </Link>
+          <p className="mt-3 text-sm text-base-content/60 max-w-xs mx-auto md:mx-0">{t.tile}</p>
+        </div>
+
+        <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2">
           {navItems.map((item) => (
             <NavLink
               key={item.id}
               to={item.to}
-              className="text-sm font-medium text-gray-400 hover:text-cyan-400 transition-colors duration-300"
+              end={item.to === "/"}
+              viewTransition
+              className={({ isActive }) =>
+                `text-sm font-medium transition-colors ${
+                  isActive ? "text-brand" : "text-base-content/60 hover:text-base-content"
+                }`
+              }
             >
               {t[item.id]}
             </NavLink>
           ))}
         </nav>
 
-        {/* 🔹 Social Icons */}
-        <div className="flex gap-6 mt-2">
-          <a
-            href="https://github.com/"
-            target="_blank"
-            rel="noreferrer"
-            className="hover:text-cyan-400 transition-colors"
-          >
-            <Github size={22} />
-          </a>
-          <a
-            href="https://linkedin.com/"
-            target="_blank"
-            rel="noreferrer"
-            className="hover:text-cyan-400 transition-colors"
-          >
-            <Linkedin size={22} />
-          </a>
-          <a
-            href="https://twitter.com/"
-            target="_blank"
-            rel="noreferrer"
-            className="hover:text-cyan-400 transition-colors"
-          >
-            <Twitter size={22} />
-          </a>
+        <div className="flex justify-center md:justify-end gap-3">
+          {socials.map(({ href, icon: Icon, label }) => (
+            <a
+              key={label}
+              href={href}
+              target={href.startsWith("http") ? "_blank" : undefined}
+              rel="noreferrer"
+              aria-label={label}
+              className="grid place-items-center w-10 h-10 rounded-xl border border-base-content/10 text-base-content/70 hover:text-brand hover:border-brand/50 hover:-translate-y-0.5 transition-all"
+            >
+              <Icon className="w-4 h-4" />
+            </a>
+          ))}
         </div>
+      </div>
 
-        {/* 🔹 Footer text */}
-        <p className="text-sm text-gray-500 mt-3 text-center">
-          © {new Date().getFullYear()} — {t.aboutme} | All rights reserved.
+      <div className="border-t border-base-content/10">
+        <p className="my-container py-5 text-xs text-base-content/50 text-center">
+          © {new Date().getFullYear()} {site.name}. {t.rights}
         </p>
       </div>
     </footer>

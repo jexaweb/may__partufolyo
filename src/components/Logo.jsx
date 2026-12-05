@@ -1,14 +1,10 @@
-import React from "react";
-
-export default function KYLogo8({ width = 100, height = 5, className = "" }) {
+export default function KYLogo8({ className = "" }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 640 160"
-      width={width}
-      height={height}
+      viewBox="20 20 600 120"
       role="img"
-      aria-label="KY.dev green"
+      aria-label="KY.dev"
       className={className}
     >
       <defs>
@@ -19,26 +15,28 @@ export default function KYLogo8({ width = 100, height = 5, className = "" }) {
       </defs>
 
       <g transform="translate(28,28)">
-        <rect x="0" y="0" width="120" height="120" rx="18" fill="#071021" />
+        <rect x="0" y="0" width="104" height="104" rx="22" fill="#071021" />
         <path
-          d="M24 36 L46 58 L24 80"
-          stroke="#00ff9d"
-          strokeWidth="6"
+          d="M30 32 L52 52 L30 72"
+          stroke="url(#g8)"
+          strokeWidth="8"
           fill="none"
           strokeLinecap="round"
+          strokeLinejoin="round"
         />
+        <path d="M58 72 H78" stroke="url(#g8)" strokeWidth="8" strokeLinecap="round" />
       </g>
 
       <text
-        x="160"
-        y="130"
-        fontFamily="Inter, Poppins, sans-serif"
-        fontSize="122"
-        fontWeight="800"
-        fill="white"
+        x="150"
+        y="122"
+        fontFamily="Space Grotesk, Inter, sans-serif"
+        fontSize="112"
+        fontWeight="700"
+        fill="currentColor"
       >
         KY
-        <tspan fill="#00ff9d">.dew</tspan>
+        <tspan fill="url(#g8)">.dev</tspan>
       </text>
     </svg>
   );
